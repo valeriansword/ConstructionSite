@@ -8,7 +8,7 @@ import { NavBar } from '@/components/ui/tubelight-navbar';
 import  GlowingEffectDemo  from '@/components/sections/glowing-cards';
 import ContactForm  from '@/components/ui/contact-form';
 import ThemeToggle from '@/components/ui/theme-toggle';
-import { Home, User, Briefcase, FileText, Mail } from 'lucide-react';
+import { Home, User, Briefcase, Mail } from 'lucide-react';
 
 function HomePage() {
   const navItems = [

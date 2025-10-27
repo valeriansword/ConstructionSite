@@ -1,5 +1,5 @@
 "use client"
-import React, { useEffect, useState } from "react"
+import  { useEffect, useState } from "react"
 import { motion } from "framer-motion"
 import { LucideIcon } from "lucide-react"
 import { cn } from "@/lib/utils"
@@ -18,7 +18,7 @@ interface NavBarProps {
 export function NavBar({ items, className }: NavBarProps) {
   const [activeTab, setActiveTab] = useState(items[0].name)
   const [isMobile, setIsMobile] = useState(false)
-
+  console.log(isMobile)
   useEffect(() => {
     const handleResize = () => {
       setIsMobile(window.innerWidth < 768)

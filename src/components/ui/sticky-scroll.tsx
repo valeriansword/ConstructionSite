@@ -1,8 +1,8 @@
 'use client';
 import { ReactLenis } from 'lenis/react';
-import React, { forwardRef } from 'react';
+import  { forwardRef } from 'react';
 
-const Component = forwardRef<HTMLElement>((props, ref) => {
+const Component = forwardRef<HTMLElement>((_, ref) => {
   return (
     <ReactLenis root>
       <main className='bg-transparent' ref={ref}>

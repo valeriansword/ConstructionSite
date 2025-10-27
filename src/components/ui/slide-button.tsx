@@ -128,7 +128,7 @@ export const SlideButton = forwardRef<HTMLButtonElement, ButtonProps>(
     return (
       <motion.div
         animate={completed ? BUTTON_STATES.completed : BUTTON_STATES.initial}
-        transition={ANIMATION_CONFIG.spring}
+        transition={ANIMATION_CONFIG.spring as any}
         className="shadow-button-inset dark:shadow-button-inset-dark relative flex h-9 items-center justify-center rounded-full bg-gray-100"
       >
         {!completed && (
